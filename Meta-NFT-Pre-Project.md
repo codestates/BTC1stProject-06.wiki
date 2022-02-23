@@ -1,10 +1,10 @@
-### **개발 및 배포 과정**
+# **개발 및 배포 과정**
 
 ```
 TestRPC -> TestNet -> MainNet
 ```
 
-- TestRPC : ???를 사용해 로컬 환경에서 개발 진행
+- TestRPC : "   "를 사용해 로컬 환경에서 개발 진행
 - TestNet : 개발 완료 후 MainNet과 동일한 환경에서 테스트
 - MainNet : 실제 서비스에 사용할 수 있도록 배포
 
