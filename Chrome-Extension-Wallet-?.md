@@ -32,6 +32,7 @@
 * Options Page
 * Using Chrome APIs
 * Asynchronous vs. synchronous methods : 대부분의 Chrome API 메서드는 비동기식
+* 실제 작성한 소스 코드 :
 
 ```
 {
